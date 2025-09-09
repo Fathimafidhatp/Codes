@@ -1,0 +1,28 @@
+files = ["mango.too","choco.too","white.too"]
+#for printing each items
+for x in files:
+
+    print(x[0:-4])
+
+#to print complete list
+
+print(files)
+
+
+for x in range (14,90,4):  #(starting,ending,gap)
+
+    print(x)
+
+
+luxries_of_life = ["time","health","loving family","faith"]
+#printing each points together
+#for loop
+for points in luxries_of_life:
+    print(points)
+
+#printing one by one
+print(points[0])
+print(points[3])
+
+for count in range (0,len(luxries_of_life),1):
+    print(count)

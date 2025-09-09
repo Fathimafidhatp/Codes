@@ -1,0 +1,7 @@
+#sort without using sort funcion
+a=[1,5,3,7,8,]
+for i in range(len(a)):
+    for j in range(i+1):
+        if a[i]<a[j]:
+            a[i],a[j]=a[j],a[i]
+print(a)
